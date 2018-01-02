@@ -20,7 +20,7 @@
 14) To update the profile of a user
 15) To connect the back end to front end
 
-** ADDITIONAL TASKS:**
+** ADDITIONAL TASKS**
 
 16) To set the status of a user - offline, online
 17) To allow sharing of pictures
