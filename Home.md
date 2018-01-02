@@ -20,13 +20,13 @@
 14) To update the profile of a user
 15) To connect the back end to front end
 
-** ADDITIONAL TASKS**
+**ADDITIONAL TASKS:**
 
 16) To set the status of a user - offline, online
 17) To allow sharing of pictures
 18) To support the profile picture of a user
 
-**SCHEDULE :**
+**SCHEDULE:**
 
 1) UI development - 2 weeks
 2) Working with Firebase (back end) and authentication - 1 week
